@@ -54,3 +54,26 @@ _In increasing order of importance:_
 ### Page 5-16
 - (S) I'm not sure that this section on combining functional and structural is beneficial. I don't think anyone assumes that one would use only use tests at one phase, for example; would people really think about **just** using functional or structural testing?
 - (S) Is there a better place for Section 3.7.2 Deterministic vs. Random? It doesn't really talk about testing techniques, but testing techniques for determining source the test data, and also doesn't discuss how one could/would combine the two.
+
+# Summary of Changes
+_Potentially incomplete_
+- Acceptance testing is now in the "target" section of level instead of "objective"; other changes to it
+- Removed "Reliability Achievement and Evaluation", including definition of "operational testing"
+- Added "Prioritization Testing"
+- Stress testing separated from load testing; no longer has "the goal of determining the behavioral limits" (2014, p. 4-7)
+- Added load, volume, failover, compatibility, scalability, elasticity, and infrastructure testing and defined reliability testing
+- Added privacy testing and added "API testing" term to heading
+- Renamed "Input Domain-Based" to "Specification-Based" and "Code-Based" to "Structure-Based" Testing
+- Elaborated on combinatorial testing
+- Added syntax testing, decision tables, cause-effect graphing, state transition testing, scenario-based testing, evidence-based, and forcing exception
+- Moved "Experience-Based Techniques" to after "Specification-" and "Structure-Based Techniques"
+- Moved error guessing to be an experience-based technique
+- Added more examples of ad-hoc testing and info on exploratory testing
+- Added list of types of data flow testing
+- Moved mutation testing from being a fault-based technique to being its own category on par with it
+- Removal of Model-based Testing Techniques section, with the following moves/renames:
+   - Finite-State Machines → State Transition Testing
+   - Formal Specifications → Syntax Testing (although "formal specification-based testing" is given as a synonym)
+   - Workflow Model → a subset of Scenario-based Testing
+   - All the above, and Decision Tables, were re-categorized as Specification-based Techniques
+- Addition of cloud-, blockchain-, big data-, and AI/ML/DL-based software, security and privacy-preserving software, and mobile apps to Application-based Techniques
