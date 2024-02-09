@@ -20,6 +20,16 @@ _In increasing order of importance:_
 
 ## Software Testing
 
+### Page 5-1
+- (G) In the sentence containing "…essential for the execution, such as…", "execution" should be more specific; for example, "execution of a test".
+
+### Page 5-4
+- (S) Subsections 1.2.1 to 1.2.6 seem to focus more on "areas" or "topics" of testing than "issues" with it; could this section be split into two?
+
+### Page 5-5
+- (C) More information on the types of oracles would be beneficial; what are the differences between them?
+- (G) Shouldn't it be "**The a**utomation of mechanized oracles…"? 
+
 ### Page 5-7
 - (G) Should be "…the end-users' expectations…" (with an apostrophe)
 - (O) Was the omission of "operational testing" (2014, p. 4-6) intentional?
