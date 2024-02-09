@@ -1,3 +1,5 @@
+All information here is limited to the software-testing-related areas of the document; currently, this includes the introductory pages and Ch. 5 Software  Testing.
+
 # Legend
 _In increasing order of importance:_  
 (G)rammar  
