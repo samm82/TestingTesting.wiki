@@ -13,6 +13,11 @@ _In increasing order of importance:_
 - (G) "2004" shouldn't be on a new line after "SWEBOK", and the period should be removed
 - (G) Shouldn't it be '…the term "software". The term "software engineering" was…'? Same on page xxv, where the former term is italicized (which would also work)
 
+## Software Requirements
+
+### Page 1-20
+- (S) Why not combine the two sentences "Determining an expected result is not always possible. Additional business domain expertise might be necessary," into "…is not always possible and may require additional business domain expertise"?
+
 ## Software Testing
 
 ### Page 5-7
