@@ -1,0 +1,56 @@
+# Legend
+_In increasing order of importance:_  
+(G)rammar  
+(S)tructure  
+(O)mission (either from SWEBOK v3.0 or just not included)  
+(A)mbiguity
+
+# Feedback
+
+### Page xxiv
+- (G) "2004" shouldn't be on a new line after "SWEBOK", and the period should be removed
+- (G) Shouldn't it be '…the term "software". The term "software engineering" was…'? Same on page xxv, where the former term is italicized (which would also work)
+
+## Software Testing
+
+### Page 5-7
+- (G) Should be "…the end-users' expectations…" (with an apostrophe)
+- (O) Was the omission of "operational testing" (2014, p. 4-6) intentional?
+
+### Page 5-8
+- (S) "…test cases to increase the rate of fault detection, the likelihood of revealing faults, the coverage…" seems a bit redundant. Why not just say "…test cases to increase the rate and likelihood of fault detection, the coverage…"?
+
+### Page 5-9
+- (A) "Scalability testing evaluates the capability to use and learn the system and the user documentation"; this seems to describe usability testing, which evaluates "how easy it is for end-users to learn to use the software" (p. 5-10). The rest of the definition seems fine
+- (A) The definition of "elasticity testing" says that one of its objectives is "to evaluate scalability"; wouldn't this be an objective of scalability testing instead?
+- (G) It should be "…after a system crash or other disaster~~s~~." to be consistent with the singular "**a** system crash", as it was in v3.0.
+
+### Page 5-10
+- (G) It should be "…whether **a** components' interface provides the correct…" or "…whether the components' interface**s** provide~~s~~ the correct…" for consistency.
+
+### Page 5-11
+- (G) Should "Boundary-Value Analysis" and "All-Combinations Testing" have hyphens?
+
+### Page 5-12
+- (S) It should be more explicit that "fuzzy testing" (why not "fuzz testing", which is more common?) is a subset of random testing, as mentioned in v3.0.
+- (A) "Evidence-based testing" isn't really defined/described, just how it applies to software engineering as a whole. What questions would be relevant? What kinds of evidence would be useful? It seems more like a "workflow" for designing other kinds of tests.
+
+### Page 5-13
+- (O) No explicit definition of control flow testing in general
+- (O) Does control flow testing for "blocks of statements[] or specific combinations of statements" have specific names? Definitions?
+- (O) No explicit definition of data flow testing in general, or of most of its subtypes
+- (G) Who does "his/her" refer to in Experience-Based Techniques? This should be replaced with "the tester's".
+
+### Page 5-14
+- (A) How is monkey testing different from fuzz testing?
+- (A) The definition of buddy testing seems vague; where does the "buddy" part come into play? How is it different from pair testing?
+- (G) I think "Pair testing allows **for** generating test cases…" is more clear.
+- (G) I think "…with broad**er** and better test coverage." is more consistent.
+- (A) The purpose of quick testing is unclear; how can "a very small test suite" provide a **guarantee** of something? I'm assuming the "SUT components that are not fully operational" are what would be the target of this testing?
+- (A) Are knowledge-based testing and ML-based testing actual testing techniques, or do they just outline where information that can be **used** to test can be obtained? This seems like a trivial disctinction (e.g., why not "literature-based testing" or "encyclopedia-based testing"?) to make.
+- (A) How are knowledge-based testing and ML-based testing different?
+- (G) "Exploit" doesn't seem like a good word choice; why not "use"?
+
+### Page 5-16
+- (S) I'm not sure that this section on combining functional and structural is beneficial. I don't think anyone assumes that one would use only use tests at one phase, for example; would people really think about **just** using functional or structural testing?
+- (S) Is there a better place for Section 3.7.2 Deterministic vs. Random? It doesn't really talk about testing techniques, but testing techniques for determining source the test data, and also doesn't discuss how one could/would combine the two.
