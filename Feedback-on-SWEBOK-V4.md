@@ -5,7 +5,7 @@ _In increasing order of importance:_
 (G)rammar  
 (S)tructure  
 (O)mission (either from SWEBOK v3.0 or just not included)  
-(A)mbiguity
+(A)mbiguity  
 (E)rror (in content)
 
 # Feedback
