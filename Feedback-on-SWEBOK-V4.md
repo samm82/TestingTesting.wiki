@@ -6,6 +6,7 @@ _In increasing order of importance:_
 (S)tructure  
 (O)mission (either from SWEBOK v3.0 or just not included)  
 (A)mbiguity
+(E)rror (in content)
 
 # Feedback
 
@@ -24,21 +25,29 @@ _In increasing order of importance:_
 - (G) In the sentence containing "…essential for the execution, such as…", "execution" should be more specific; for example, "execution of a test".
 
 ### Page 5-4
-- (S) Subsections 1.2.1 to 1.2.6 seem to focus more on "areas" or "topics" of testing than "issues" with it; could this section be split into two?
+- (S) Subsections 1-6, 10, 12, and 14-15 of Section 1.2 Key Issues seem to focus more on "areas for consideration" or "topics" of testing than actual "issues"; could this section be split into two, one of actual issues and one of these "areas for consideration"
 
 ### Page 5-5
-- (C) More information on the types of oracles would be beneficial; what are the differences between them?
+- (O) More information on the types of oracles would be beneficial; what are the differences between them?
 - (G) Shouldn't it be "**The a**utomation of mechanized oracles…"? 
+- (A) What does "managing the infeasible paths" mean? Identifying them? Removing them?
+- (G) The phrase "infeasible paths can also be connected to the analysis and detection process for security vulnerabilities" seems confusing; why not say "the analysis and detection process for security vulnerabilities sometimes involves infeasible paths"; does that change the intent?
+- (E) The sentence "Additionally, infeasible paths can also be connected to the analysis and detection process for security vulnerabilities and can improve accuracy," implies that "infeasible paths … can improve accuracy", which doesn't make sense.
+- (S) Similar issue as the one described for Page 5-4: "Evaluating the SUT, measuring a testing technique’s efficacy, and judging whether testing can be stopped are important issues for software testing...."; I don't think "issues" is the best word choice here.
+
+### Page 5-6
+- (S) Similar issue as the one described for Page 5-4: The section on Off-Line vs. Online Testing should likely be moved; why not to Section 3.7. Selecting and Combining Techniques?
+- (G) It looks weird to see "off-line" with a hyphen and "online" without. I personally would remove the hyphen in "off-line".
 
 ### Page 5-7
-- (G) Should be "…the end-users' expectations…" (with an apostrophe)
+- (G) Should be "…the end-users' expectations…" (with an apostrophe).
 - (O) Was the omission of "operational testing" (2014, p. 4-6) intentional?
 
 ### Page 5-8
 - (S) "…test cases to increase the rate of fault detection, the likelihood of revealing faults, the coverage…" seems a bit redundant. Why not just say "…test cases to increase the rate and likelihood of fault detection, the coverage…"?
 
 ### Page 5-9
-- (A) "Scalability testing evaluates the capability to use and learn the system and the user documentation"; this seems to describe usability testing, which evaluates "how easy it is for end-users to learn to use the software" (p. 5-10). The rest of the definition seems fine
+- (A) "Scalability testing evaluates the capability to use and learn the system and the user documentation"; this seems to describe usability testing, which evaluates "how easy it is for end-users to learn to use the software" (p. 5-10). The rest of the definition seems fine.
 - (A) The definition of "elasticity testing" says that one of its objectives is "to evaluate scalability"; wouldn't this be an objective of scalability testing instead?
 - (G) It should be "…after a system crash or other disaster~~s~~." to be consistent with the singular "**a** system crash", as it was in v3.0.
 
@@ -46,11 +55,11 @@ _In increasing order of importance:_
 - (G) It should be "…whether **a** components' interface provides the correct…" or "…whether the components' interface**s** provide~~s~~ the correct…" for consistency.
 
 ### Page 5-11
-- (G) Should "Boundary-Value Analysis" and "All-Combinations Testing" have hyphens?
+- (G) Should "Boundary-Value Analysis" and "All-Combinations Testing" have hyphens or no? They don't in ISO/IEC/IEEE 29119-4:2021, for example (see [3.3](https://www.iso.org/obp/ui#iso:std:iso-iec-ieee:29119:-4:ed-2:v1:en:term:3.3) and [3.12](https://www.iso.org/obp/ui#iso:std:iso-iec-ieee:29119:-4:ed-2:v1:en:term:3.12), respectively).
 
 ### Page 5-12
 - (S) It should be more explicit that "fuzzy testing" (why not "fuzz testing", which is more common?) is a subset of random testing, as mentioned in v3.0.
-- (A) "Evidence-based testing" isn't really defined/described, just how it applies to software engineering as a whole. What questions would be relevant? What kinds of evidence would be useful? It seems more like a "workflow" for designing other kinds of tests.
+- (A) "Evidence-based testing" isn't really defined/described, just how it applies to software engineering as a whole. What questions would be relevant? What kinds of evidence would be useful? It seems more like a "workflow" for designing other kinds of tests rather than an actual type of testing.
 
 ### Page 5-13
 - (O) No explicit definition of control flow testing in general
@@ -64,7 +73,7 @@ _In increasing order of importance:_
 - (G) I think "Pair testing allows **for** generating test cases…" is more clear.
 - (G) I think "…with broad**er** and better test coverage." is more consistent.
 - (A) The purpose of quick testing is unclear; how can "a very small test suite" provide a **guarantee** of something? I'm assuming the "SUT components that are not fully operational" are what would be the target of this testing?
-- (A) Are knowledge-based testing and ML-based testing actual testing techniques, or do they just outline where information that can be **used** to test can be obtained? This seems like a trivial disctinction (e.g., why not "literature-based testing" or "encyclopedia-based testing"?) to make.
+- (A) Are knowledge-based testing and ML-based testing actual testing techniques, or do they just outline where information that can be **used** to test can be obtained? This seems like a trivial distinction (e.g., why not "literature-based testing" or "encyclopedia-based testing"?) to make.
 - (A) How are knowledge-based testing and ML-based testing different?
 - (G) "Exploit" doesn't seem like a good word choice; why not "use"?
 
