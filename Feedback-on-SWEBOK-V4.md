@@ -38,6 +38,7 @@ _In increasing order of importance:_
 ### Page 5-6
 - (S) Similar issue as the one described for Page 5-4: The section on Off-Line vs. Online Testing should likely be moved; why not to Section 3.7. Selecting and Combining Techniques?
 - (G) It looks weird to see "off-line" with a hyphen and "online" without. I personally would remove the hyphen in "off-line".
+- (S) The last sentence of the Off-Line vs. Online Testing section doesn't seem to add much information, since this is true of almost every type of testing! Should this be removed?
 
 ### Page 5-7
 - (G) Should be "…the end-users' expectations…" (with an apostrophe).
