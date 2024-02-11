@@ -1,4 +1,4 @@
-All information here is limited to the software-testing-related areas of the document; currently, this includes the introductory pages and Ch. 5 Software  Testing.
+All information here is limited to the software-testing-related areas of the document; currently, this includes the introductory pages, Ch. 1 Software Requirements, and Ch. 5 Software Testing.
 
 # Legend
 _In increasing order of importance:_  
