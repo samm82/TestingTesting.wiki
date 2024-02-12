@@ -49,6 +49,7 @@ _In increasing order of importance:_
 
 ### Page 5-9
 - (A) "Scalability testing evaluates the capability to use and learn the system and the user documentation. It also focuses on the system's effectiveness in supporting user tasks and the ability to recover from user errors"; this seems to describe usability testing, which evaluates "how easy it is for end-users to learn to use the software" (p. 5-10).
+- (E) _Software Engineering_ by Ian Sommerville is cited as the only source for the section on elasticity testing, but the words "elasticity" and "elastic" don't even show up in the book!
 - (A) The definition of "elasticity testing" says that one of its objectives is "to evaluate scalability"; wouldn't this be an objective of scalability testing instead?
 - (G) It should be "…after a system crash or other disaster~~s~~." to be consistent with the singular "**a** system crash", as it was in v3.0.
 
