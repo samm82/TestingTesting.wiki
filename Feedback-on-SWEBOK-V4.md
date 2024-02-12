@@ -48,7 +48,7 @@ _In increasing order of importance:_
 - (S) "…test cases to increase the rate of fault detection, the likelihood of revealing faults, the coverage…" seems a bit redundant. Why not just say "…test cases to increase the rate and likelihood of fault detection, the coverage…"?
 
 ### Page 5-9
-- (A) "Scalability testing evaluates the capability to use and learn the system and the user documentation"; this seems to describe usability testing, which evaluates "how easy it is for end-users to learn to use the software" (p. 5-10). The rest of the definition seems fine.
+- (A) "Scalability testing evaluates the capability to use and learn the system and the user documentation. It also focuses on the system's effectiveness in supporting user tasks and the ability to recover from user errors"; this seems to describe usability testing, which evaluates "how easy it is for end-users to learn to use the software" (p. 5-10).
 - (A) The definition of "elasticity testing" says that one of its objectives is "to evaluate scalability"; wouldn't this be an objective of scalability testing instead?
 - (G) It should be "…after a system crash or other disaster~~s~~." to be consistent with the singular "**a** system crash", as it was in v3.0.
 
