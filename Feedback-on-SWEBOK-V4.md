@@ -25,7 +25,7 @@ _In increasing order of importance:_
 - (G) In the sentence containing "…essential for the execution, such as…", "execution" should be more specific; for example, "execution of a test".
 
 ### Page 5-4
-- (S) Subsections 1-6, 10, 12, and 14-15 of Section 1.2 Key Issues seem to focus more on "areas for consideration" or "topics" of testing than actual "issues"; could this section be split into two, one of actual issues and one of these "areas for consideration"
+- (S) Subsections 1-6, 10, 12, and 14 of Section 1.2 Key Issues seem to focus more on "areas for consideration" or "topics" of testing than actual "issues"; could this section be split into two, one of actual issues and one of these "areas for consideration"
 
 ### Page 5-5
 - (O) More information on the types of oracles would be beneficial; what are the differences between them?
@@ -42,7 +42,6 @@ _In increasing order of importance:_
 
 ### Page 5-7
 - (G) Should be "…the end-users' expectations…" (with an apostrophe).
-- (O) Was the omission of "operational testing" (2014, p. 4-6) intentional?
 
 ### Page 5-8
 - (S) "…test cases to increase the rate of fault detection, the likelihood of revealing faults, the coverage…" seems a bit redundant. Why not just say "…test cases to increase the rate and likelihood of fault detection, the coverage…"?
@@ -78,6 +77,9 @@ _In increasing order of importance:_
 - (A) Are knowledge-based testing and ML-based testing actual testing techniques, or do they just outline where information that can be **used** to test can be obtained? This seems like a trivial distinction (e.g., why not "literature-based testing" or "encyclopedia-based testing"?) to make.
 - (A) How are knowledge-based testing and ML-based testing different?
 - (G) "Exploit" doesn't seem like a good word choice; why not "use"?
+
+### Page 5-15
+- (O) Was the omission of "operational testing" as a form of testing intentional? It was defined in SWEBOK v3.0 (p. 4-6).
 
 ### Page 5-16
 - (S) I'm not sure that this section on combining functional and structural is beneficial. I don't think anyone assumes that one would use only use tests at one phase, for example; would people really think about **just** using functional or structural testing?
