@@ -53,14 +53,14 @@ _In increasing order of importance:_
 - (G) It should be "…after a system crash or other disaster~~s~~." to be consistent with the singular "**a** system crash", as it was in v3.0.
 
 ### Page 5-10
-- (G) It should be "…whether **a** components' interface provides the correct…" or "…whether the components' interface**s** provide~~s~~ the correct…" for consistency.
+- (G) It should be "…whether **a** component's interface provides the correct…" or "…whether the components' interface**s** provide~~s~~ the correct…" for consistency.
 
 ### Page 5-11
 - (G) Should "Boundary-Value Analysis" and "All-Combinations Testing" have hyphens or no? They don't in ISO/IEC/IEEE 29119-4:2021, for example (see [3.3](https://www.iso.org/obp/ui#iso:std:iso-iec-ieee:29119:-4:ed-2:v1:en:term:3.3) and [3.12](https://www.iso.org/obp/ui#iso:std:iso-iec-ieee:29119:-4:ed-2:v1:en:term:3.12), respectively).
 
 ### Page 5-12
 - (S) It should be more explicit that "fuzzy testing" (why not "fuzz testing", which is more common?) is a subset of random testing, as mentioned in v3.0.
-- (A) "Evidence-based testing" isn't really defined/described, just how it applies to software engineering as a whole. What questions would be relevant? What kinds of evidence would be useful? It seems more like a "workflow" for designing other kinds of tests rather than an actual type of testing.
+- (A) Evidence-based testing isn't really defined/described, just how it applies to software engineering as a whole. What questions would be relevant? What kinds of evidence would be useful? It seems more like a "workflow" for designing other kinds of tests rather than an actual type of testing.
 
 ### Page 5-13
 - (O) No explicit definition of control flow testing in general
@@ -83,7 +83,9 @@ _In increasing order of importance:_
 
 ### Page 5-16
 - (S) I'm not sure that this section on combining functional and structural is beneficial. I don't think anyone assumes that one would use only use tests at one phase, for example; would people really think about **just** using functional or structural testing?
+- (O) "Combining different testing techniques" seems to be the focus of this section (3.7. Selecting and Combining Techniques), but there is no information about how deterministic and random testing would be combined.
 - (S) Is there a better place for Section 3.7.2 Deterministic vs. Random? It doesn't really talk about testing techniques, but testing techniques for determining source the test data, and also doesn't discuss how one could/would combine the two.
+- (O) The claim is made that "Several analytical and empirical comparisons have been conducted to analyze the conditions that make one approach more effective than the other," but no examples (or their results!) are given.
 
 # Summary of Changes
 _Potentially incomplete_
