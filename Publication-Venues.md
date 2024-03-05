@@ -1,6 +1,6 @@
 # Conferences
 
-In #41, I found a resource listing a large number of conferences pertaining to software engineering. I filtered these to ones with upcoming submission deadlines by country and found the following. So far, I think the most viable are C3S2E 2024, ICSME 2024, and SEKE 2024. I will also keep running my script to see when new conferences are added.
+In #41, I found a resource listing a large number of conferences pertaining to software engineering. I filtered these to ones with upcoming submission deadlines by country and found the following. So far, I think the most viable are [C3S2E 2024](https://github.com/samm82/TestGen-Thesis/wiki/Publication-Venues#c3s2e-2024-tenth-international-c-conference-on-computer-science--software-engineering-website), [ICSME 2024](https://github.com/samm82/TestGen-Thesis/wiki/Publication-Venues#icsme-2024-40th-ieee-international-conference-on-software-maintenance-and-evolution-website), and [SEKE 2024](https://github.com/samm82/TestGen-Thesis/wiki/Publication-Venues#seke-2024-the-36th-international-conference-on-software-engineering-and-knowledge-engineering). I will also keep running my script to see when new conferences are added.
 
 ## Canada
 
