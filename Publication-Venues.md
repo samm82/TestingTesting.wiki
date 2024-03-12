@@ -8,7 +8,7 @@ In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource
 - h5-index of 35 ([Google Scholar](https://scholar.google.ca/citations?hl=en&view_op=search_venues&vq=IEEE+International+Conference+on+Software+Maintenance+and+Evolution)) and a 23.0% acceptance rate ([OpenResearch](https://www.openresearch.org/wiki/ICSME))
 
 ## AdNLP 2024: 5th International conference on Advanced Natural Language Processing
-- May 25-26, 2024 in Vancouver | Submission Date: Mar 9
+- May 25-26, 2024 in Vancouver | Submission Date: Mar 16
 - Some encouraged topics are "ontologies" and "text mining", but I'm assuming these are aimed to be automated, not manual like I'm doing, so this is probably out of scope.
 
 ## Other Countries:
