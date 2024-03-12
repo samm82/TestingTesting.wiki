@@ -13,7 +13,7 @@ In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource
 
 ## Other Countries:
 ### QRS 2024: The 24th IEEE International Conference on Software Quality, Reliability, and Security ([website](https://qrs24.techconf.org/))
-- Jul 1-5, 2024 in Cambridge, UK | Submission Date: Mar 18 (Mar 11 for abstract registration)
+- Jul 1-5, 2024 in Cambridge, UK | Submission Date: Mar 25 (Mar 18 for abstract registration)
 - "Software Testing, Verification, and Validation" is a topic of interest
 - h5-index of 24 ([Google Scholar](https://scholar.google.ca/citations?hl=en&view_op=search_venues&vq=IEEE+International+Conference+on+Software+Quality%2C+Reliability%2C+and+Security)) and a 26.3% acceptance rate ([ConferencePartner](https://www.myhuiban.com/conference/264?lang=en_us))
 
