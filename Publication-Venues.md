@@ -1,6 +1,6 @@
 # Conferences
 
-In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource listing a large number of conferences pertaining to software engineering. I filtered these to ones with upcoming submission deadlines by country (so far Canada and USA) and found the following. So far, I think [ICSME 2024](https://github.com/samm82/TestGen-Thesis/wiki/Publication-Venues#icsme-2024-40th-ieee-international-conference-on-software-maintenance-and-evolution-website) is the most viable (and it seems like we agree; see [#42](https://github.com/samm82/TestGen-Thesis/issues/42)). I will also keep running my script to see when new conferences are added. I also found [this paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7528968) containing a list of 101 academic conferences about software testing; only [QRS 2024](https://github.com/samm82/TestGen-Thesis/wiki/Publication-Venues#qrs-2024-the-24th-ieee-international-conference-on-software-quality-reliability-and-security-website) seemed to be "high" quality, wasn't too focused (or irrelevant), and has a submission date in the future (although it's in the UK).
+In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource listing a large number of conferences pertaining to software engineering. I filtered these to ones with upcoming submission deadlines by country (so far Canada and USA) and found the following. So far, I think [ICSME 2024](https://github.com/samm82/TestGen-Thesis/wiki/Publication-Venues#icsme-2024-40th-ieee-international-conference-on-software-maintenance-and-evolution-website) is the most viable (and it seems like we agree; see [#42](https://github.com/samm82/TestGen-Thesis/issues/42)). I will also keep running my script to see when new conferences are added. I also found [this paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7528968) containing a list of 101 academic conferences about software testing; only [QRS 2024](https://github.com/samm82/TestGen-Thesis/wiki/Publication-Venues#qrs-2024-the-24th-ieee-international-conference-on-software-quality-reliability-and-security-website) seemed to be "high" quality, wasn't too focused (or irrelevant), and has a submission date in the future (although it's in the UK), but still didn't quite make the cut ([#42](https://github.com/samm82/TestGen-Thesis/issues/42)).
 
 ## ICSME 2024: 40th IEEE International Conference on Software Maintenance and Evolution ([website](https://conf.researchr.org/home/icsme-2024))
 - Oct 6-11, 2024 in Flagstaff, AZ | Submission Date: Apr 11 (Apr 4)
@@ -10,12 +10,6 @@ In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource
 ## AdNLP 2024: 5th International conference on Advanced Natural Language Processing
 - May 25-26, 2024 in Vancouver | Submission Date: Mar 16
 - Some encouraged topics are "ontologies" and "text mining", but I'm assuming these are aimed to be automated, not manual like I'm doing, so this is probably out of scope.
-
-## Other Countries:
-### QRS 2024: The 24th IEEE International Conference on Software Quality, Reliability, and Security ([website](https://qrs24.techconf.org/))
-- Jul 1-5, 2024 in Cambridge, UK | Submission Date: Mar 25 (Mar 18 for abstract registration)
-- "Software Testing, Verification, and Validation" is a topic of interest
-- h5-index of 24 ([Google Scholar](https://scholar.google.ca/citations?hl=en&view_op=search_venues&vq=IEEE+International+Conference+on+Software+Quality%2C+Reliability%2C+and+Security)) and a 26.3% acceptance rate ([ConferencePartner](https://www.myhuiban.com/conference/264?lang=en_us))
 
 # Journals
 
