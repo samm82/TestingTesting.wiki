@@ -4,6 +4,7 @@ In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource
 
 ## ICSME 2024: 40th IEEE International Conference on Software Maintenance and Evolution ([website](https://conf.researchr.org/home/icsme-2024))
 - Oct 6-11, 2024 in Flagstaff, AZ | Submission Date: Apr 11 (Apr 4)
+- Important notes: "Papers submitted … must not have been published elsewhere and must not be under review", must "adhere to the two-column IEEE conference proceedings format", "must not exceed 10 pages (including figures and appendices) plus up to 2 pages that contain ONLY references", will go through "a double anonymous reviewing process", and must be presented by one of the authors
 - "Software testing theory and practice" is given in their "not limit[ing]" list of topics
 - h5-index of 35 ([Google Scholar](https://scholar.google.ca/citations?hl=en&view_op=search_venues&vq=IEEE+International+Conference+on+Software+Maintenance+and+Evolution)) and a 23.0% acceptance rate ([OpenResearch](https://www.openresearch.org/wiki/ICSME))
 
@@ -21,7 +22,8 @@ In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource
 - h5-index of 30 ([Google Scholar](https://scholar.google.ca/citations?hl=en&view_op=search_venues&vq=International+Symposium+on+Empirical+Software+Engineering+and+Measurement)) and an average 22% acceptance rate ([ACM](https://dl.acm.org/doi/proceedings/10.1145/3544902#acceptance-rates)); the previous edition has been downloaded almost 5'000 times ([ACM](https://dl.acm.org/doi/proceedings/10.1145/3544902))
 
 ## AdNLP 2024: 5th International conference on Advanced Natural Language Processing
-- May 25-26, 2024 in Vancouver | Submission Date: Mar 16
+- May 25-26, 2024 in Vancouver (Hybrid) | Submission Date: Mar 16
+- Important notes: "Submissions … should not have been published previously or be under consideration for publication" and should use "CSCP format: 20 Pages including figures and references" (they provide a LaTeX template)
 - Some encouraged topics are "ontologies" and "text mining", but I'm assuming these are aimed to be automated, not manual like I'm doing, so this is probably out of scope.
 
 # Journals
