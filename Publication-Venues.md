@@ -21,12 +21,15 @@ In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource
 - One of the "topics commonly addressed using an empirical approach" is "software verification and validation, including analysis and testing"! 🥳
 - h5-index of 30 ([Google Scholar](https://scholar.google.ca/citations?hl=en&view_op=search_venues&vq=International+Symposium+on+Empirical+Software+Engineering+and+Measurement)) and an average 22% acceptance rate ([ACM](https://dl.acm.org/doi/proceedings/10.1145/3544902#acceptance-rates)); the previous edition has been downloaded almost 5'000 times ([ACM](https://dl.acm.org/doi/proceedings/10.1145/3544902))
 
-## AdNLP 2024: 5th International conference on Advanced Natural Language Processing
-- May 25-26, 2024 in Vancouver (Hybrid) | Submission Date: Mar 16
-- Important notes: "Submissions … should not have been published previously or be under consideration for publication" and should use "CSCP format: 20 Pages including figures and references" (they provide a LaTeX template)
-- Some encouraged topics are "ontologies" and "text mining", but I'm assuming these are aimed to be automated, not manual like I'm doing, so this is probably out of scope.
-
 ## Uncertain
+### ACM WSSE 2024: 6th World Symposium on Software Engineering
+- Sep 13, 2024 - Sep 15, 2024 in Kyoto, Japan | Submission Date: Apr 30, 2024
+- Important notes: they provide a LaTeX template, and if used, "manuscripts should be at least 4 full pages and extra pages will be charged when the paper has over 5 pages" and "will be double-blind peer reviewed" ([source](https://wsse.org/submit.html))
+- "Software testing and analysis" is a [topic](https://wsse.org/cfp.html)
+- They "request that you have your work proof-read prior to submission by a native English speaker (or at least a fluent English speaker)", but I doubt they did that for their website 🙃
+- 3/84 of the committee are from a top-100 university
+- h5-index of 8 ([Google Scholar](https://scholar.google.ca/citations?hl=en&view_op=search_venues&vq=%22World+Symposium+on+Software+Engineering%22)) and over 10'000 downloads since its inception in 2019 ([ACM](https://dl.acm.org/conference/wsse))
+
 ### ICCSIT 2024: 17th International Conference on Computer Science and Information Technology 
 - Oct 23-25, 2024 in Dubai, UAE | Submission Date: Mar 16
 - Some of the [committee](https://iccsit.org/committee.html) are from top-100 universities, but they are in "higher up" positions like chairs; from what I can tell, the technical committee itself doesn't seem to have (m)any top-100 university representation 😞
@@ -37,6 +40,11 @@ In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource
 - Oct 9-11, 2024 in Huddersfield, UK | Submission Date: May 10, 2024
 - Important notes: "Submissions must not be under consideration for publication elsewhere", "will be subject to a double-blind peer review process", and must not exceed 10MB; a LaTeX template is provided
 - Similar [committee](https://www.icctd.org/com.html) issue to [ICCSIT 2024](https://github.com/samm82/TestGen-Thesis/wiki/Publication-Venues/#iccsit-2024-17th-international-conference-on-computer-science-and-information-technology), except some International Advisory Committee members are from top-100 universities in China
+
+### AdNLP 2024: 5th International conference on Advanced Natural Language Processing
+- May 25-26, 2024 in Vancouver (Hybrid) | Submission Date: Mar 16
+- Important notes: "Submissions … should not have been published previously or be under consideration for publication" and should use "CSCP format: 20 Pages including figures and references" (they provide a LaTeX template)
+- Some encouraged topics are "ontologies" and "text mining", but I'm assuming these are aimed to be automated, not manual like I'm doing, so this is probably out of scope.
 
 # Journals
 
