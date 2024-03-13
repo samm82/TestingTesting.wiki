@@ -33,7 +33,7 @@ In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource
 - Has a similar name to _many_ conferences; there is an "International Scientific and Technical Conference on Computer Sciences and Information Technologies (CSIT)" with a 30 h5-index, but it is not this one (and it may _also_ have an [imitator](https://csit2024.org/index))
 - Very broad topic list that includes "software engineering", but nothing specific to testing
 
-## TechDev--EI 2024: 13th International Conference on Computer Technologies and Development (TechDev 2024)
+### TechDev--EI 2024: 13th International Conference on Computer Technologies and Development (TechDev 2024)
 - Oct 9-11, 2024 in Huddersfield, UK | Submission Date: May 10, 2024
 - Important notes: "Submissions must not be under consideration for publication elsewhere", "will be subject to a double-blind peer review process", and must not exceed 10MB; a LaTeX template is provided
 - Similar [committee](https://www.icctd.org/com.html) issue to [ICCSIT 2024](https://github.com/samm82/TestGen-Thesis/wiki/Publication-Venues/#iccsit-2024-17th-international-conference-on-computer-science-and-information-technology), except some International Advisory Committee members are from top-100 universities in China
