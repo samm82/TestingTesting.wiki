@@ -7,6 +7,19 @@ In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource
 - "Software testing theory and practice" is given in their "not limit[ing]" list of topics
 - h5-index of 35 ([Google Scholar](https://scholar.google.ca/citations?hl=en&view_op=search_venues&vq=IEEE+International+Conference+on+Software+Maintenance+and+Evolution)) and a 23.0% acceptance rate ([OpenResearch](https://www.openresearch.org/wiki/ICSME))
 
+## ISSTA 2024: 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis
+- Sep 16-20, 2024 in Vienna, Austria | Submission Date: Apr 12
+- Important notes: "Submissions … should not have been published previously or be under consideration for publication" and "should be at most 10 pages in length, with at most 2 additional pages for references only" and will go through a double-blind review process
+- They are looking for "research papers describing original contributions in testing … of computer software", including "original theoretical or empirical research, new techniques, methods for emerging systems, in-depth case studies, infrastructures of testing and analysis, or tools"; seems right up our alley!
+- h5-index of 40 ([Google Scholar](https://scholar.google.ca/citations?hl=en&view_op=search_venues&vq=International+Symposium+on+Software+Testing+and+Analysis)) and an average 27% acceptance rate ([ACM](https://dl.acm.org/doi/proceedings/10.1145/3597926#acceptance-rates)); the previous edition has been downloaded almost 35'000 times ([ACM](https://dl.acm.org/doi/proceedings/10.1145/3597926))
+
+## ESEM 2024: 18th ACM/IEEE International Symposium on Empirical Software Engineering and Measurement
+- Oct 20-25, 2024 in Barcelona, Spain | Submission Date: Apr 26 (abstract; submission due May 6)
+- Important notes: "Submissions should _not_ be under consideration for publication or presentation elsewhere", "are limited to 10 pages excluding references and 12 pages with references", will go through "a double-blind review process", and "must be presented by one of the authors"
+- They are looking for "research results related to empirical software engineering" done "from an empirical perspective and using a rigorous empirical method", including "survey research" and "systematic literature reviews … that include a strong synthesis part", which seems like what I'm doing
+- One of the "topics commonly addressed using an empirical approach" is "software verification and validation, including analysis and testing"! 🥳
+- h5-index of 30 ([Google Scholar](https://scholar.google.ca/citations?hl=en&view_op=search_venues&vq=International+Symposium+on+Empirical+Software+Engineering+and+Measurement)) and an average 22% acceptance rate ([ACM](https://dl.acm.org/doi/proceedings/10.1145/3544902#acceptance-rates)); the previous edition has been downloaded almost 5'000 times ([ACM](https://dl.acm.org/doi/proceedings/10.1145/3544902))
+
 ## AdNLP 2024: 5th International conference on Advanced Natural Language Processing
 - May 25-26, 2024 in Vancouver | Submission Date: Mar 16
 - Some encouraged topics are "ontologies" and "text mining", but I'm assuming these are aimed to be automated, not manual like I'm doing, so this is probably out of scope.
