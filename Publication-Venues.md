@@ -30,6 +30,15 @@ In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource
 - 3/84 of the committee are from a top-100 university
 - h5-index of 8 ([Google Scholar](https://scholar.google.ca/citations?hl=en&view_op=search_venues&vq=%22World+Symposium+on+Software+Engineering%22)) and over 10'000 downloads since its inception in 2019 ([ACM](https://dl.acm.org/conference/wsse))
 
+### QUORS 2024: 18th IEEE International Workshop on Quality Oriented Reuse of Software ([website](https://ieeecompsac.computer.org/2024/quors/))
+- Jul 2-4, 2024 in Osaka, Japan | Submission Date: Apr 15, 2024
+- Important notes: "Authors submitting articles must disclose whether there are prior publications, e.g., conference articles, by the authors that are similar, whether published or submitted" ([IEEE policy](https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/))
+- They provide an IEEE template and state "all submissions must use US 8.5×11 letter page format"
+- The main focus is "software reuse which emphasizes meeting strict quality requirements"; this includes the topic of "software quality metrics and testing"
+- 2/28 of the committee is from a top-100 university
+- Despite it being put on by IEEE, I couldn't find anything on Google Scholar or ACM; is this because it's a workshop? Are workshops in scope for us?
+   - It seems to be under [IEEE COMPSAC 2014](https://ieeecompsac.computer.org/2024/), which has a 32 h5-index ([Google Scholar](https://scholar.google.ca/citations?hl=en&view_op=search_venues&vq=compsac))
+
 ### ICCSIT 2024: 17th International Conference on Computer Science and Information Technology 
 - Oct 23-25, 2024 in Dubai, UAE | Submission Date: Mar 16
 - 1/48 of the technical [committee](https://iccsit.org/committee.html) and 4/21 of the "higher ups", like chairs, are from top-100 universities
