@@ -26,6 +26,13 @@ In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource
 - Important notes: "Submissions … should not have been published previously or be under consideration for publication" and should use "CSCP format: 20 Pages including figures and references" (they provide a LaTeX template)
 - Some encouraged topics are "ontologies" and "text mining", but I'm assuming these are aimed to be automated, not manual like I'm doing, so this is probably out of scope.
 
+## Uncertain
+### ICCSIT 2024: 17th International Conference on Computer Science and Information Technology 
+- Oct 23-25, 2024 in Dubai, UAE | Submission Date: Mar 16
+- Some of the [committee](https://iccsit.org/committee.html) are from top-100 universities, but they are in "higher up" positions like chairs; from what I can tell, the technical committee itself doesn't seem to have (m)any top-100 university representation 😞
+- Many conferences have similar names; there is an "International Scientific and Technical Conference on Computer Sciences and Information Technologies (CSIT)" with a 30 h5-index, but it is not this one (and it may _also_ have an [imitator](https://csit2024.org/index))
+- Very broad topic list that includes "software engineering", but nothing specific to testing
+
 # Journals
 
 ## Software Testing, Verification and Reliability
