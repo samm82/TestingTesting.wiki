@@ -32,18 +32,19 @@ In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource
 
 ### ICCSIT 2024: 17th International Conference on Computer Science and Information Technology 
 - Oct 23-25, 2024 in Dubai, UAE | Submission Date: Mar 16
-- Some of the [committee](https://iccsit.org/committee.html) are from top-100 universities, but they are in "higher up" positions like chairs; from what I can tell, the technical committee itself doesn't seem to have (m)any top-100 university representation 😞
+- 1/48 of the technical [committee](https://iccsit.org/committee.html) and 4/21 of the "higher ups", like chairs, are from top-100 universities
 - Has a similar name to _many_ conferences; there is an "International Scientific and Technical Conference on Computer Sciences and Information Technologies (CSIT)" with a 30 h5-index, but it is not this one (and it may _also_ have an [imitator](https://csit2024.org/index))
 - Very broad topic list that includes "software engineering", but nothing specific to testing
 
 ### TechDev--EI 2024: 13th International Conference on Computer Technologies and Development (TechDev 2024)
 - Oct 9-11, 2024 in Huddersfield, UK | Submission Date: May 10, 2024
 - Important notes: "Submissions must not be under consideration for publication elsewhere", "will be subject to a double-blind peer review process", and must not exceed 10MB; a LaTeX template is provided
-- Similar [committee](https://www.icctd.org/com.html) issue to [ICCSIT 2024](https://github.com/samm82/TestGen-Thesis/wiki/Publication-Venues/#iccsit-2024-17th-international-conference-on-computer-science-and-information-technology), except some International Advisory Committee members are from top-100 universities in China
+- 3/39 of the [committee](https://www.icctd.org/com.html) are from top-100 universities
 
 ### AdNLP 2024: 5th International conference on Advanced Natural Language Processing
 - May 25-26, 2024 in Vancouver (Hybrid) | Submission Date: Mar 16
 - Important notes: "Submissions … should not have been published previously or be under consideration for publication" and should use "CSCP format: 20 Pages including figures and references" (they provide a LaTeX template)
+- 1/78 of the [committee](https://icaita2024.org/adnlp/committee) are from top-100 universities; some are from schools like "University of Economics in Katowice" and "National Health Research Institutes"
 - Some encouraged topics are "ontologies" and "text mining", but I'm assuming these are aimed to be automated, not manual like I'm doing, so this is probably out of scope.
 
 # Journals
