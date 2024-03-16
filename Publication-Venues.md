@@ -21,6 +21,13 @@ In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource
 - One of the "topics commonly addressed using an empirical approach" is "software verification and validation, including analysis and testing"! 🥳
 - h5-index of 30 ([Google Scholar](https://scholar.google.ca/citations?hl=en&view_op=search_venues&vq=International+Symposium+on+Empirical+Software+Engineering+and+Measurement)) and an average 22% acceptance rate ([ACM](https://dl.acm.org/doi/proceedings/10.1145/3544902#acceptance-rates)); the previous edition has been downloaded almost 5'000 times ([ACM](https://dl.acm.org/doi/proceedings/10.1145/3544902))
 
+## ICSOFT 2024: 19th International Conference on Software Technologies ([website](https://icsoft.scitevents.org/))
+- Jul 8-10, 2024 in Dijon, France (Hybrid) | Submission Date: Apr 1, 2024
+- Important notes: "submissions should not substantially overlap work which has been published elsewhere or simultaneously submitted to a journal or another conference with proceedings" and will go through a "double-blind paper evaluation method" ([CFP](https://icsoft.scitevents.org/CallForPapers.aspx#A1)).
+- There are three main topic areas (our most relevant one is "SOFTWARE ENGINEERING AND SYSTEMS DEVELOPMENT") with multiple subtopics (which includes "Automated Software Engineering", "Software Engineering Tools", and "Testing and Testability").
+- 9 out of 239 of their program committee are from top-100 universities.
+- Assuming [this](https://scholar.google.ca/citations?hl=en&view_op=search_venues&vq=International+Conference+on+Software+Technologies+) is them (note that this one says "Joint"), they have an h5-index of 13.
+
 ## Uncertain
 ### ACM WSSE 2024: 6th World Symposium on Software Engineering
 - Sep 13, 2024 - Sep 15, 2024 in Kyoto, Japan | Submission Date: Apr 30, 2024
