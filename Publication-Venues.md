@@ -51,6 +51,13 @@ In [#41](https://github.com/samm82/TestGen-Thesis/issues/41), I found a resource
 - Important notes: "Submissions must not be under consideration for publication elsewhere", "will be subject to a double-blind peer review process", and must not exceed 10MB; a LaTeX template is provided
 - 3/39 of the [committee](https://www.icctd.org/com.html) are from top-100 universities
 
+### DCCS 2024: The 3rd International Workshop on Dependable Computing for Complex Systems
+- Jun 24-27, 2024 in Brisbane, Australia | Submission Date: Mar 22, 2024
+- Important notes: they are looking for "unpublished research papers … of at most 8 pages, including figures, references, and appendices" (and don't permit "simultaneous submissions to other conferences") that "conform to IEEE authoring guidelines" (and provide a template)
+- "Software testing, verification, and validation" is listed as a [topic of interest](https://www.dccs2024.com/topics-of-interest)
+- None of the program [committee](https://www.dccs2024.com/committee) is from a top-100 university, but 1/7 of the co-chairs is (all committee members are from Japan or China; not sure if that skews this metric)
+- I can't find any metrics for their credibility, which is probably a bad sign 😅
+
 # Journals
 
 ## Software Testing, Verification and Reliability
