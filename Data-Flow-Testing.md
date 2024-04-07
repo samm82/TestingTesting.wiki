@@ -1,7 +1,7 @@
 # "Uses"
 - Data Use: an "executable statement where the value of a variable is accessed" (IEEE, 2017, p. 120; OG 2015)
-- Computation Data Use (c-Use): a "use of the value of a variable in any type of statement" (IEEE, 2017, p. 83; OG 2015); e.g., the use of a variable in a computation or I/O statement (van Vliet, 2000, p. 424)
-- Predicate Data Use (p-Use): a "data use associated with the decision outcome of the predicate portion of a decision statement" (IEEE, 2017, p. 332; OG 2015); e.g., the use of a variable in a conditional (van Vliet, 2000, p. 424)
+- Computation Data Use (C-use or c-use): a "use of the value of a variable in any type of statement" (IEEE, 2017, p. 83; OG 2015); e.g., the use of a variable in a computation or I/O statement (van Vliet, 2000, p. 424)
+- Predicate Data Use (P-use or p-use): a "data use associated with the decision outcome of the predicate portion of a decision statement" (IEEE, 2017, p. 332; OG 2015); e.g., the use of a variable in a conditional (van Vliet, 2000, p. 424)
    - Predicate: a "logical expression which evaluates to TRUE or FALSE, normally to direct the execution path in code" (IEEE, 2017, p. 331; OG 2015)
 
 # "Definitions"
