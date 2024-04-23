@@ -6,7 +6,7 @@
 
 # "Definitions"
 - Data (or Variable) Definition: a "statement where a variable is assigned a value" (IEEE, 2017, p. 115; OG 2015)
-- (Data) Definition {}-Use Pair: a "data definition and subsequent {} data use, where the data use uses the value defined in the data definition" (IEEE, 2017, pp. 115, 125; OG 2015)
+- (Data) Definition {}-Use Pair: a "data definition and subsequent {} data use, where the data use uses the value defined in the data definition" (IEEE, 2017, pp. 115, 125; OG 2015; similar in Hamburg and Mogyorodi, 2024)
    - "C-use, p-use, and all-use are all more specialized categories of data flow coverage criteria" because they put an "emphasis" on these and the "distribution[s] of th[ese] pair[s] across the code" (Peters and Pedrycz, 2000, p. 477)
 
 # Paths
