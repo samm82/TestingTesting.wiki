@@ -10,9 +10,9 @@
    - "C-use, p-use, and all-use are all more specialized categories of data flow coverage criteria" because they put an "emphasis" on these and the "distribution[s] of th[ese] pair[s] across the code" (Peters and Pedrycz, 2000, p. 477)
 
 # Paths
-- Path: "a sequence of instructions that are performed in the execution of a computer program" (IEEE, 2017, p. 316) or test item (IEEE, 2017, p. 316; OG IEE 2015)
+- Path: "a sequence of [consecutive (Hamburg and Mogyorodi, 2024)] instructions that are performed in the execution of a computer program" (IEEE, 2017, p. 316) or test item (IEEE, 2017, p. 316; OG IEE 2015)
    - Hamburg and Mogyorodi (2024) give "control flow path" as a synonym
-   - Based on this, the following two definitions seem less than useful, and I would define a (control flow) sub-path as "a (consecutive?) subsequence of instructions that are performed within a larger context in the execution of a computer program" (IEEE, 2017, p. 316) or test item (IEEE, 2017, p. 316; OG IEE 2015)
+   - Based on this, the following two definitions seem less than useful, and I would define a (control flow) sub-path as "a consecutive subsequence of instructions that are performed within the larger context of the execution of a computer program" (IEEE, 2017, p. 316) or test item (IEEE, 2017, p. 316; OG IEEE 2015)
       - Sub-Path: a "path that is part of a larger path" (IEEE, 2017, p. 444; OG 2015)
       - Control Flow Sub-Path: a "sequence of executable statements within a test item" (IEEE, 2017, p. 101; OG 2015)
 - Path Testing: "Testing designed to execute all or selected paths through a computer program" (IEEE, 2017, p. 316)
