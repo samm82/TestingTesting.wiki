@@ -1,12 +1,14 @@
+**Data Flow Testing**: control flow testing with additional "information about how the variables are defined, used, and killed" (Washizaki, 2024, p. 5-13) "based on exercising definition-use pairs" (IEEE, 2021, p. 3)
+
 # "Uses"
-- Data Use: an "executable statement where the value of a variable is accessed" (IEEE, 2017, p. 120; OG 2015)
-- Computation Data Use (C-use or c-use): a "use of the value of a variable in any type of statement" (IEEE, 2017, p. 83; OG 2015) **OR** all data uses that are _not_ P-uses; e.g., the use of a variable in a computation or I/O statement (van Vliet, 2000, p. 424)
+- Data Use: an "executable statement where the value of a variable is accessed" (IEEE, 2021, p. 3; 2017, p. 120; OG 2015)
+- Computation Data Use (C-use or c-use): a "use of the value of a variable in any type of statement" (IEEE, 2021, p. 2; 2017, p. 83; OG 2015) **OR** all data uses that are _not_ P-uses; e.g., the use of a variable in a computation or I/O statement (van Vliet, 2000, p. 424)
 - Predicate Data Use (P-use or p-use): a "data use associated with the decision outcome of the predicate portion of a decision statement" (IEEE, 2017, p. 332; OG 2015); e.g., the use of a variable in a conditional (van Vliet, 2000, p. 424)
    - Predicate: a "logical expression which evaluates to TRUE or FALSE, normally to direct the execution path in code" (IEEE, 2017, p. 331; OG 2015)
 
 # "Definitions"
-- Data (or Variable) Definition: a "statement where a variable is assigned a value" (IEEE, 2017, p. 115; OG 2015)
-- (Data) Definition {}-Use Pair: a "data definition and subsequent {} data use, where the data use uses the value defined in the data definition" (IEEE, 2017, pp. 115, 125; OG 2015; similar in Hamburg and Mogyorodi, 2024)
+- Data (or Variable) Definition: a "statement where a variable is assigned a value" (IEEE, 2021, p. 3; 2017, p. 115; OG 2015)
+- (Data) Definition {}-Use Pair: a "data definition and subsequent {} data use, where the data use uses the value defined in the data definition" (IEEE, 2021, p. 3; 2017, pp. 115, 125; OG 2015; similar in Hamburg and Mogyorodi, 2024)
    - "C-use, p-use, and all-use are all more specialized categories of data flow coverage criteria" because they put an "emphasis" on these and the "distribution[s] of th[ese] pair[s] across the code" (Peters and Pedrycz, 2000, p. 477)
 
 # Paths
