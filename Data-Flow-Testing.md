@@ -3,8 +3,8 @@
 # "Uses"
 - Data Use: an "executable statement where the value of a variable is accessed" (IEEE, 2021, p. 3; 2017, p. 120; OG 2015)
 - Computation Data Use (C-use or c-use): a "use of the value of a variable in any type of statement" (IEEE, 2021, p. 2; 2017, p. 83; OG 2015) **OR** all data uses that are _not_ P-uses; e.g., the use of a variable in a computation or I/O statement (van Vliet, 2000, p. 424)
-- Predicate Data Use (P-use or p-use): a "data use associated with the decision outcome of the predicate portion of a decision statement" (IEEE, 2017, p. 332; OG 2015); e.g., the use of a variable in a conditional (van Vliet, 2000, p. 424)
-   - Predicate: a "logical expression which evaluates to TRUE or FALSE, normally to direct the execution path in code" (IEEE, 2017, p. 331; OG 2015)
+- Predicate Data Use (P-use or p-use): a "data use associated with the decision outcome of the predicate portion of a decision statement" (IEEE, 2021, p. 5; 2017, p. 332; OG 2015); e.g., the use of a variable in a conditional (van Vliet, 2000, p. 424)
+   - Predicate: a "logical expression which evaluates to TRUE or FALSE to direct the execution path in code" (IEEE, 2021, p. 5; similar in 2017, p. 331; OG 2015)
 
 # "Definitions"
 - Data (or Variable) Definition: a "statement where a variable is assigned a value" (IEEE, 2021, p. 3; 2017, p. 115; OG 2015)
@@ -12,10 +12,10 @@
    - "C-use, p-use, and all-use are all more specialized categories of data flow coverage criteria" because they put an "emphasis" on these and the "distribution[s] of th[ese] pair[s] across the code" (Peters and Pedrycz, 2000, p. 477)
 
 # Paths
-- Path: "a sequence of [consecutive (Hamburg and Mogyorodi, 2024)] instructions that are performed in the execution of a computer program" (IEEE, 2017, p. 316) or test item (IEEE, 2017, p. 316; OG IEE 2015)
+- Path: "a sequence of [consecutive (Hamburg and Mogyorodi, 2024)] instructions that are performed in the execution of a computer program" (IEEE, 2017, p. 316) or test item (IEEE, 2021, p. 5; 2017, p. 316; OG IEE 2015)
    - Hamburg and Mogyorodi (2024) give "control flow path" as a synonym
    - Based on this, the following two definitions seem less than useful, and I would define a (control flow) sub-path as "a consecutive subsequence of instructions that are performed within the larger context of the execution of a computer program" (IEEE, 2017, p. 316) or test item (IEEE, 2017, p. 316; OG IEEE 2015)
-      - Sub-Path: a "path that is part of a larger path" (IEEE, 2017, p. 444; OG 2015)
+      - Sub-Path: a "path that is part of a larger path" (IEEE, 2021, p. 5; 2017, p. 444; OG 2015)
       - Control Flow Sub-Path: a "sequence of executable statements within a test item" (IEEE, 2017, p. 101; OG 2015)
 - Path Testing: "Testing designed to execute all or selected paths through a computer program" (IEEE, 2017, p. 316)
 - Definition-Use Path: [a path between] a "data definition and subsequent predicate or computational data use, where the data use uses the value defined in the data definition" (IEEE, 2017, p. 125; OG 2015); "a path from a variable definition to [one of] its use[s] that contains no redefinition of the variable" (Peters and Pedrycz, 2000, pp. 478-479)
