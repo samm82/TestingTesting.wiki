@@ -1,16 +1,3 @@
-**Data Flow Testing**: control flow testing with additional "information about how the variables are defined, used, and killed" (Washizaki, 2024, p. 5-13) "based on exercising definition-use pairs" (IEEE, 2021, p. 3)
-
-# "Uses"
-- Data Use: an "executable statement where the value of a variable is accessed" (IEEE, 2021, p. 3; 2017, p. 120; OG 2015) or "an occurrence of a variable in which the variable is not given a new value" (2021, p. 27)
-- Computation Data Use (C-use or c-use): a "use of the value of a variable in any type of statement" (IEEE, 2021, p. 2; 2017, p. 83; OG 2015), "as an input to the computation of the definition of any variable or of an output" (2021, p. 27; similar in van Vliet, 2000, p. 424), or not as a P-use; e.g., the use of a variable in a computation or I/O statement (van Vliet, 2000, p. 424)
-- Predicate Data Use (P-use or p-use): a "data use associated with the decision outcome of the predicate portion of a decision statement" (IEEE, 2021, p. 5; 2017, p. 332; OG 2015; similar in 2021, p. 27); e.g., the use of a variable in a conditional (van Vliet, 2000, p. 424) like "a while-loop or if-then-else" (IEEE, 2021, p. 27)
-   - Predicate: a "logical expression which evaluates to TRUE or FALSE to direct the execution path in code" (IEEE, 2021, p. 5; similar in 2017, p. 331; OG 2015)
-
-# "Definitions"
-- Data (or Variable) Definition: a "statement where a variable is assigned a value" (IEEE, 2021, p. 3; 2017, p. 115; OG 2015; similar in 2012, p. 27); "possibly … the same value as it had before" (2021, p. 27)
-- (Data) Definition {}-Use Pair: a "data definition and subsequent {} data use, where the data use uses the value defined in the data definition" (IEEE, 2021, p. 3; 2017, pp. 115, 125; OG 2015; similar in Hamburg and Mogyorodi, 2024) and "there has been no intervening redefinition of the variable's value" (2021, p. 27; OG Burnstein, 2003)
-   - "C-use, p-use, and all-use are all more specialized categories of data flow coverage criteria" because they put an "emphasis" on these and the "distribution[s] of th[ese] pair[s] across the code" (Peters and Pedrycz, 2000, p. 477)
-
 # Paths
 - Path: "a sequence of [consecutive (Hamburg and Mogyorodi, 2024)] instructions that are performed in the execution of a computer program" (IEEE, 2017, p. 316) or test item (IEEE, 2021, p. 5; 2017, p. 316; OG IEE 2015)
    - Hamburg and Mogyorodi (2024) give "control flow path" as a synonym
