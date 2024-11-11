@@ -1,14 +1,3 @@
-# Paths
-- Path: "a sequence of [consecutive (Hamburg and Mogyorodi, 2024)] instructions that are performed in the execution of a computer program" (IEEE, 2017, p. 316) or test item (IEEE, 2021, p. 5; 2017, p. 316; OG IEE 2015)
-   - Hamburg and Mogyorodi (2024) give "control flow path" as a synonym
-   - Based on this, the following two definitions seem less than useful, and I would define a (control flow) sub-path as "a consecutive subsequence of instructions that are performed within the larger context of the execution of a computer program" (IEEE, 2017, p. 316) or test item (IEEE, 2017, p. 316; OG IEEE 2015)
-      - Sub-Path: a "path that is part of a larger path" (IEEE, 2021, p. 5; 2017, p. 444; OG 2015)
-      - Control Flow Sub-Path: a "sequence of executable statements within a test item" (IEEE, 2017, p. 101; OG 2015)
-- Path Testing: "Testing designed to execute all or selected paths through a computer program" (IEEE, 2017, p. 316)
-- Definition-Use Path: [a path between] a "data definition and subsequent predicate or computational data use, where the data use uses the value defined in the data definition" (IEEE, 2017, p. 125; OG 2015); "a path from a variable definition to [one of] its use[s] that contains no redefinition of the variable" (Peters and Pedrycz, 2000, pp. 478-479)
-- Definition-Clear Path: a path from a variable's definition to a statement with no reassignment between the two (van Vliet, 2000, p. 424)
-
-# Testing Approaches
 | Approach | IEEE, 2021 | IEEE, 2017; OG 2015 | Washizaki, 2024, p. 5-13 | van Vliet, 2000 | Peters and Pedrycz, 2000 |
 |---|---|---|---|---|---|
 | All-C-Uses | Testing that exercises "control flow sub-paths from each variable definition to each c-use of that definition (with no intervening definitions)" (p. 27) | Testing that aims to execute all data "use[s] of the value of a variable in any type of statement" (p. 83) |  | Testing that aims to execute all definition-clear paths from each definition to each use of a variable in a computation or I/O statement; _weaker than All-Uses (implied by p. 425) and All-C-Uses/Some-P-Uses (implied by pp. 425, 433)_ | Testing that aims to execute "path[s] start[ing] from a definition of the variable and end[ing] at a statement in which it is involved in computing" (p. 479) |
